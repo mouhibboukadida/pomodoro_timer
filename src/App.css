@@ -1,0 +1,82 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+}
+
+.card {
+  background: white;
+  padding: 32px;
+  border-radius: 20px;
+  width: 420px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,.1);
+}
+
+header h1 {
+  margin-bottom: 4px;
+}
+
+.modes {
+  display: flex;
+  gap: 8px;
+  margin: 24px 0;
+}
+
+.modes button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  background: #f1f5f9;
+}
+
+.modes .active.focus { background: #f43f5e; color: white; }
+.modes .active.short { background: #10b981; color: white; }
+.modes .active.long  { background: #3b82f6; color: white; }
+
+.timer {
+  position: relative;
+}
+
+svg circle {
+  fill: none;
+  stroke: #e2e8f0;
+  stroke-width: 12;
+}
+
+svg circle.focus { stroke: #f43f5e; }
+svg circle.shortBreak { stroke: #10b981; }
+svg circle.longBreak { stroke: #3b82f6; }
+
+.time {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 2.5rem;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.controls button {
+  border: none;
+  border-radius: 50%;
+  padding: 16px;
+  cursor: pointer;
+}
+
+.play {
+  background: black;
+  color: white;
+}
